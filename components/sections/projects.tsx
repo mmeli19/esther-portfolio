@@ -8,6 +8,17 @@ import { SectionHeader } from "@/components/section-header";
 
 const PROJECTS = [
   {
+    title: "Loop Legends",
+    role: "Creator / Product Owner & Developer",
+    summary:
+      "A learning app for Texas high school Computer Science I, plus a TExES Computer Science 8–12 exam prep app for teachers. It covers all 62 Computer Science I standards across 17 units in Python or Java, with a spaced-repetition Daily Review, streaks, and coding games like Bug Hunt, Binary Blitz, and Output Lab. Teachers get a PIN-protected class dashboard. I built it after seeing how many students and new CS teachers struggle with this content.",
+    tags: ["Next.js", "React", "TypeScript", "EdTech", "Spaced Repetition"],
+    github: "https://github.com/mmeli19/loop-legends",
+    image: undefined,
+    cardBg: "bg-sage-50/30",
+    roleColor: "text-sage-700",
+  },
+  {
     title: "GoTrash",
     role: "Product Manager / UX Designer",
     summary:

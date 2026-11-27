@@ -101,7 +101,7 @@ export function Hero() {
                 <WobbleUnderline color="#a373ff" />
               </span>
               <br />
-              Software engineer turned{" "}
+              Software engineer &amp;{" "}
               <span className="relative inline-block">
                 <span className="italic text-blush-600">project manager.</span>
                 <WobbleUnderline color="#a373ff" />
@@ -114,14 +114,14 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="mt-6 max-w-xl text-lg leading-relaxed text-stone-500 text-pretty"
             >
-              Currently pursuing my MBA in Project Management at Indiana
-              Institute of Technology, I&apos;m applying that foundation
-              hands-on as a Construction Project Management Intern with ACE
-              EPIC, collaborating with the National Park Service. With years of
-              experience leading cross-functional teams at Palo Alto Networks
-              and managing full product lifecycles, I bring both the technical
-              fluency and the leadership mindset to move projects from idea to
-              impact.
+              I grew from intern to full-time frontend engineer at Palo Alto
+              Networks, shipping features for the Prisma SD-WAN product. Most
+              recently, as a Project Management Intern with the National Park
+              Service, I reviewed multimillion-dollar capital construction
+              projects for investment review boards. I&apos;m a U.S. Army
+              veteran, I&apos;m finishing my MBA in Project Management at
+              Indiana Tech, and I&apos;m building Loop Legends, a coding
+              practice app for Texas students and teachers.
             </motion.p>
 
             <motion.div
@@ -231,7 +231,7 @@ export function Hero() {
                 Experience
               </p>
               <p className="text-sm font-semibold text-stone-800">
-                4+ yrs · Palo Alto Networks
+                5+ yrs · Palo Alto Networks
               </p>
             </motion.div>
             <motion.div

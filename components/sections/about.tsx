@@ -69,18 +69,21 @@ export function About() {
               how I think about discipline, training, and team chemistry.
             </p>
             <p>
-              At <span className="font-medium text-stone-800">Palo Alto Networks</span>, I&apos;ve spent 4+ years
-              shipping SD-WAN features end-to-end: scoping with product, building
-              with engineering, and shepherding releases through QA. Along the
-              way I picked up a stint at a blockchain startup, served as a{" "}
+              At <span className="font-medium text-stone-800">Palo Alto Networks</span>, I grew from intern
+              to full-time frontend engineer, shipping SD-WAN features end-to-end:
+              scoping with product, building with engineering, and shepherding
+              releases through QA. Along the way I worked at a blockchain startup, served as a{" "}
               <span className="font-medium text-stone-800">U.S. Army Supply Clerk</span>, and started my{" "}
               <span className="font-medium text-stone-800">MBA in Project Management</span> at Indiana Tech.
             </p>
             <p>
-              Today I&apos;m focused on the intersection of <span className="font-medium text-stone-800">technical
-              fluency</span> and <span className="font-medium text-stone-800">program leadership</span> — the
-              skillset I&apos;m sharpening through my current Construction Project
-              Management internship and graduate coursework.
+              Most recently I was a{" "}
+              <span className="font-medium text-stone-800">Project Management Intern with the National Park Service</span>,
+              reviewing multimillion-dollar capital construction projects. Today I&apos;m
+              focused on where <span className="font-medium text-stone-800">technical
+              fluency</span> meets <span className="font-medium text-stone-800">program leadership</span>, and
+              I&apos;m building <span className="font-medium text-stone-800">Loop Legends</span>, a computer
+              science learning app for Texas students and teachers.
             </p>
           </motion.div>
 

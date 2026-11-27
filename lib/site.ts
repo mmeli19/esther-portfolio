@@ -2,7 +2,7 @@ export const SITE = {
   name: "Esther M. Burnett",
   email: "estherburnett23@gmail.com",
   location: "Cypress, TX",
-  linkedin: "https://www.linkedin.com/in/esther-chukwunwike/",
+  linkedin: "https://www.linkedin.com/in/esther-burnett/",
   github: "https://github.com/mmeli19",
   youtube: "https://www.youtube.com/@esthersechos",
   /**
