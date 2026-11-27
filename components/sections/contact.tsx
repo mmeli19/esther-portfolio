@@ -68,7 +68,7 @@ export function Contact() {
                 eyebrow="Let's connect"
                 eyebrowClassName="text-blush-600"
                 title="Building something great? I&apos;d love to hear about it."
-                description="Whether you're hiring a project manager, looking to collaborate, or just want to say hi — I read every message."
+                description="Whether you're hiring a TPM, PM, or engineer, looking to collaborate, or just want to say hi — I read every message."
               />
               <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-lavender-200/80 bg-white/80 px-4 py-2 text-sm font-medium text-stone-800 shadow-sm backdrop-blur">
                 <MapPin className="h-4 w-4 text-stone-400" />

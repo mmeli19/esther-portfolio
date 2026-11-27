@@ -103,7 +103,7 @@ export function Hero() {
               <br />
               Software engineer &amp;{" "}
               <span className="relative inline-block">
-                <span className="italic text-blush-600">project manager.</span>
+                <span className="italic text-blush-600">TPM/PM.</span>
                 <WobbleUnderline color="#a373ff" />
               </span>
             </motion.h1>

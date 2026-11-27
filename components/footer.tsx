@@ -21,7 +21,7 @@ export function Footer() {
                 Esther M. Burnett
               </p>
               <p className="text-xs text-stone-500">
-                Project Manager · Engineer · Lifelong teammate
+                TPM/PM · Engineer · Lifelong teammate
               </p>
             </div>
           </div>

@@ -50,7 +50,7 @@ export function About() {
         <SectionHeader
           eyebrow="About"
           title="A multidisciplinary builder."
-          description="Engineer by training, project manager by craft, athlete and soldier by formation. I love getting messy problems into shape and shipping the result with a team that trusts each other."
+          description="Engineer by training, TPM/PM by craft, athlete and soldier by formation. I love getting messy problems into shape and shipping the result with a team that trusts each other."
         />
 
         <div className="mt-14 grid gap-10 lg:grid-cols-[1fr_1.2fr]">
