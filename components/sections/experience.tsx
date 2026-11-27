@@ -36,7 +36,7 @@ const ROLES: Role[] = [
   {
     company: "Palo Alto Networks",
     title: "Software Engineer",
-    period: "Feb 2022 – Jul 2026",
+    period: "Feb 2023 – Jul 2026",
     tags: ["Agile / Scrum", "Cross-functional", "Mentorship", "SD-WAN"],
     accent: "bg-lavender-500 shadow-lavender-500/40",
     companyColor: "text-stone-600",
